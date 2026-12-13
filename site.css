@@ -1101,6 +1101,12 @@ body.page-light .contact-card p,
 body.page-light .contact-card li { color: #4c6375; }
 body.page-light .card-link { color: #0a8f63; }
 body.page-light .card-link:hover { color: #077a52; }
+/* credentials table: light zebra rows instead of the hardcoded near-black
+   ones (dark-on-dark = unreadable under the blue theme) */
+body.page-light table.compare tbody tr:nth-child(even) { background: #e9f1f8; }
+body.page-light table.compare tbody tr:hover { background: #d9e8f4; }
+body.page-light table.compare td.good { color: #0a7d5e; }
+body.page-light table.compare td.bad { color: #b03a2e; }
 /* contact form fields: light instead of hardcoded dark */
 body.page-light .contact-card input,
 body.page-light .contact-card select,
