@@ -26,7 +26,15 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  /* Pin the root size so rem-based text renders identically in every browser,
+     regardless of the browser's default/minimum font-size setting (fixes
+     Chrome rendering text larger than Edge). */
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 
 body {
   margin: 0;
@@ -309,7 +317,7 @@ img { max-width: 100%; height: auto; display: block; }
   position: relative;
   border-radius: var(--radius) var(--radius) 0 0;
   box-shadow: var(--shadow-lg);
-  width: min(1000px, 96%);
+  width: min(660px, 88%);
   margin: 0 auto;
   display: block;
 }
@@ -507,6 +515,11 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .stats .stat span { font-size: .85rem; color: #a8c4d6; }
+
+/* compact stats band (index.html): smaller numbers and labels */
+.stats-sm { padding: 22px 24px; gap: 14px; }
+.stats-sm .stat b { font-size: 1.35rem; }
+.stats-sm .stat span { font-size: .74rem; }
 
 /* ---------- Comparison table ---------- */
 .table-wrap {
@@ -869,7 +882,7 @@ html.js-reveal .reveal.visible { opacity: 1; transform: none; }
 .hero-side.tilt-l { transform: rotate(-3deg); }
 @media (max-width: 920px) {
   .hero-inner { grid-template-columns: 1fr; }
-  .hero-side { width: min(180px, 55%); margin-top: 26px; }
+  .hero-side { width: min(100px, 34%); margin-top: 26px; }
 }
 
 /* ============================================================
@@ -1002,8 +1015,11 @@ table.compare tbody tr:hover { background: #10293e; }
 .site-footer { background: linear-gradient(180deg, #04070c, #071019); }
 
 /* hero balance: wider text column, narrower right image */
-.hero-inner { grid-template-columns: 1.7fr .3fr; gap: 30px; }
-.hero-side { width: min(160px, 100%); padding: 10px; border-radius: 18px; }
+@media (min-width: 921px) {
+  .hero-inner { grid-template-columns: 1.7fr .3fr; }
+}
+.hero-inner { gap: 30px; }
+.hero-side { width: min(90px, 100%); padding: 6px; border-radius: 12px; }
 .hero .lead { max-width: 760px; }
 
 /* slimmer hero CTA buttons */
@@ -1024,3 +1040,78 @@ table.compare tbody tr:hover { background: #10293e; }
 /* smaller h2-level headings (feature rows, section titles) */
 h2 { font-size: clamp(1.05rem, 2vw, 1.35rem); }
 .cta-band h2 { font-size: clamp(1.15rem, 2.2vw, 1.5rem); }
+
+/* home hero (index.html only): pull the profile.py terminal up tight under the
+   CTA buttons and compact the copy above it so the terminal is fully visible
+   without scrolling. Scoped via .hero-home so other pages are untouched. */
+.hero-home .hero-inner { padding: 16px 0 0; }
+.hero-home .eyebrow { margin-bottom: 8px; }
+.hero-home h1 { margin-bottom: 8px; }
+.hero-home .lead { margin-bottom: 6px; }
+.hero-home .hero-actions { margin: 18px 0; justify-content: center; }
+.hero-home .hero-actions .btn { padding: 4px 18px; font-size: .8rem; line-height: 1.4; }
+.hero-home .hero-terminal {
+  margin: 0 auto;
+  font-size: .8rem;
+  line-height: 1.55;
+}
+.hero-home .hero-terminal pre { padding: 12px 18px 14px; }
+
+/* ============================================================
+   EXPERIMENT — DARK BLUE BACKGROUND (all pages)
+   Activated by <body class="page-light">.
+   To roll back: delete this whole block and the class attribute.
+   Dark hero / header / stats / CTA band / footer are kept as accents.
+   Text on the blue background is light; text inside white cards
+   and tables is explicitly kept dark.
+   ============================================================ */
+body.page-light {
+  --bg:     #3d6ea5;   /* dark blue page background */
+  --card:   #ffffff;
+  --ink:    #eef6fc;   /* body text sits on the blue bg → light */
+  --muted:  #c3d8e8;
+  --line:   #2a5480;
+  --shadow-sm: 0 1px 3px rgba(8, 25, 42, .25);
+  --shadow-md: 0 6px 22px rgba(8, 25, 42, .30);
+  --shadow-lg: 0 14px 40px rgba(8, 25, 42, .35);
+  background: var(--bg);
+}
+/* no CRT scanlines over the blue page */
+body.page-light::before { display: none; }
+/* headings & kickers sitting directly on the blue bg → light */
+body.page-light .section-head h2,
+body.page-light .feature-copy h2 { color: #fff; }
+body.page-light .section-head .kicker,
+body.page-light .feature-copy .kicker { color: #a8e6ff; }
+body.page-light .section-head h2::before { color: #7de8b8; }  /* $ prompt */
+/* links sitting on the blue bg → light (card links keep their green) */
+body.page-light .section a:not(.btn):not(.card-link) { color: #cfe8ff; }
+/* white surfaces (cards, steps, tables, contact card) keep dark text */
+body.page-light .card,
+body.page-light .step,
+body.page-light .contact-card,
+body.page-light table.compare { color: #1c2f3f; }
+body.page-light .card h3,
+body.page-light .step h3,
+body.page-light .contact-card h3 { color: #0f2e46; }
+body.page-light .card p,
+body.page-light .card ul,
+body.page-light .step p,
+body.page-light .contact-card p,
+body.page-light .contact-card li { color: #4c6375; }
+body.page-light .card-link { color: #0a8f63; }
+body.page-light .card-link:hover { color: #077a52; }
+/* contact form fields: light instead of hardcoded dark */
+body.page-light .contact-card input,
+body.page-light .contact-card select,
+body.page-light .contact-card textarea {
+  background: #eef5fb;
+  color: #1c2f3f;
+}
+body.page-light .contact-card input:focus,
+body.page-light .contact-card select:focus,
+body.page-light .contact-card textarea:focus {
+  background: #fff;
+  border-color: #2b7cb8;
+  box-shadow: 0 0 0 3px rgba(43, 124, 184, .18);
+}
