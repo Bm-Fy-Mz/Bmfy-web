@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Arial, sans-serif">
+  <defs><linearGradient id="pb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05121f"/><stop offset="1" stop-color="#123a5e"/></linearGradient>
+  <marker id="pa" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#4de3f4"/></marker></defs>
+  <rect width="900" height="260" rx="14" fill="url(#pb)"/>
+  <g stroke="#4de3f4" stroke-width="2" fill="none" marker-end="url(#pa)">
+    <path d="M170 130 H 220"/><path d="M370 130 H 420"/><path d="M570 130 H 620"/><path d="M770 130 H 810"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <rect x="30" y="95" width="140" height="70" rx="10" fill="#0b2540" stroke="#7b5cf5" stroke-width="2"/>
+    <text x="100" y="125" fill="#eef6fa" font-weight="bold">Suspicious</text><text x="100" y="145" fill="#eef6fa" font-weight="bold">email intake</text>
+    <rect x="220" y="95" width="150" height="70" rx="10" fill="#0b2540" stroke="#00bcd4" stroke-width="1.5"/>
+    <text x="295" y="125" fill="#eef6fa" font-weight="bold">Evidence</text><text x="295" y="145" fill="#eef6fa" font-weight="bold">collection</text>
+    <rect x="420" y="95" width="150" height="70" rx="10" fill="#0b2540" stroke="#00bcd4" stroke-width="1.5"/>
+    <text x="495" y="125" fill="#eef6fa" font-weight="bold">Analysis +</text><text x="495" y="145" fill="#eef6fa" font-weight="bold">verdict</text>
+    <rect x="620" y="95" width="150" height="70" rx="10" fill="#0b2540" stroke="#00bcd4" stroke-width="1.5"/>
+    <text x="695" y="125" fill="#eef6fa" font-weight="bold">Case record</text><text x="695" y="145" fill="#eef6fa" font-weight="bold">+ reply draft</text>
+    <rect x="810" y="95" width="70" height="70" rx="10" fill="#1b1033" stroke="#7b5cf5" stroke-width="2"/>
+    <text x="845" y="122" fill="#b48cff" font-weight="bold">Human</text><text x="845" y="140" fill="#b48cff" font-weight="bold">approve</text>
+  </g>
+  <text x="30" y="230" fill="#5f7f92" font-size="12">Phish Hunter — automated triage with a human-in-the-loop checkpoint before any action</text>
+</svg>

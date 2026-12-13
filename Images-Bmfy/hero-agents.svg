@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a2c"/><stop offset="1" stop-color="#123a5e"/></linearGradient>
+    <linearGradient id="vio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b5cf5"/><stop offset="1" stop-color="#4de3f4"/></linearGradient>
+  </defs>
+  <rect width="1000" height="340" rx="14" fill="url(#bg)"/>
+  <g stroke="rgba(120,220,235,.10)"><path d="M0 40H1000M0 100H1000M0 160H1000M0 220H1000M0 280H1000M100 0V340M250 0V340M400 0V340M550 0V340M700 0V340M850 0V340"/></g>
+  <!-- supervisor -->
+  <rect x="60" y="120" width="170" height="100" rx="12" fill="#0b2540" stroke="url(#vio)" stroke-width="2.5"/>
+  <text x="145" y="165" fill="#4de3f4" font-size="17" font-weight="bold" text-anchor="middle">Supervisor</text>
+  <text x="145" y="190" fill="#8fb3c8" font-size="12" text-anchor="middle">agent orchestration</text>
+  <!-- arrows -->
+  <g stroke="#4de3f4" stroke-width="2" fill="none" marker-end="url(#ar)">
+    <path d="M230 140 C 300 120, 330 90, 390 80"/>
+    <path d="M230 170 C 300 170, 330 170, 390 170"/>
+    <path d="M230 200 C 300 220, 330 250, 390 260"/>
+    <path d="M610 80 C 670 90, 700 120, 760 140"/>
+    <path d="M610 170 H 760"/>
+    <path d="M610 260 C 670 250, 700 220, 760 200"/>
+  </g>
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#4de3f4"/></marker></defs>
+  <!-- sub-agents -->
+  <g>
+    <rect x="390" y="50" width="220" height="60" rx="10" fill="#0b2540" stroke="#00bcd4" stroke-width="1.5"/>
+    <text x="500" y="75" fill="#eef6fa" font-size="14" font-weight="bold" text-anchor="middle">Discovery + Ingestion</text>
+    <text x="500" y="95" fill="#8fb3c8" font-size="11" text-anchor="middle">documents → embeddings</text>
+    <rect x="390" y="140" width="220" height="60" rx="10" fill="#0b2540" stroke="#00bcd4" stroke-width="1.5"/>
+    <text x="500" y="165" fill="#eef6fa" font-size="14" font-weight="bold" text-anchor="middle">Hybrid Retrieval</text>
+    <text x="500" y="185" fill="#8fb3c8" font-size="11" text-anchor="middle">vector + keyword + rerank</text>
+    <rect x="390" y="230" width="220" height="60" rx="10" fill="#0b2540" stroke="#00bcd4" stroke-width="1.5"/>
+    <text x="500" y="255" fill="#eef6fa" font-size="14" font-weight="bold" text-anchor="middle">Wiki Grounding</text>
+    <text x="500" y="275" fill="#8fb3c8" font-size="11" text-anchor="middle">self-correcting loops</text>
+  </g>
+  <!-- output -->
+  <rect x="760" y="120" width="170" height="100" rx="12" fill="#0b2540" stroke="url(#vio)" stroke-width="2.5"/>
+  <text x="845" y="158" fill="#4de3f4" font-size="15" font-weight="bold" text-anchor="middle">Grounded output</text>
+  <text x="845" y="182" fill="#8fb3c8" font-size="12" text-anchor="middle">low hallucination</text>
+  <text x="845" y="200" fill="#8fb3c8" font-size="12" text-anchor="middle">citations included</text>
+  <text x="60" y="318" fill="#5f7f92" font-size="12">LangGraph · LangChain · Google ADK · MCP — multi-agent RAG architecture</text>
+</svg>
