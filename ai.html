@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Practice — Bmfy Bo | Agentic AI, Multi-Agent Systems, RAG &amp; Model Operations</title>
+    <meta name="description" content="Bmfy Bo's AI practice: multi-agent orchestration with LangGraph, LangChain, Google ADK and the OpenAI SDK; agentic RAG with hybrid retrieval; local LLM deployment and benchmarking; MCP tool integration.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav">
+        <a class="brand" href="index.html">
+            <span class="brand-badge">BB</span>
+            <span class="brand-tag">CS · AI/ML &amp; Cybersecurity<br>UMD Honors College</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown active">
+                <a href="ai.html">AI <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="ai.html">AI Practice<small>Agentic AI, RAG and model operations</small></a>
+                    <a href="ai.html#agentic">Multi-Agent Systems<small>LangGraph · LangChain · ADK · MCP</small></a>
+                    <a href="ai.html#rag">Agentic RAG &amp; LLM Wiki<small>Hybrid retrieval, grounded answers</small></a>
+                    <a href="ai.html#modelops">Model Operations<small>Local deployment &amp; benchmarking</small></a>
+                    <a href="ai.html#stack">Frameworks &amp; Stack<small>What I build with, and how I learned it</small></a>
+                </div>
+            </li>
+            <li><a href="security.html">Cybersecurity</a></li>
+            <li class="dropdown">
+                <a href="projects.html">Projects <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="projects.html">All Projects<small>Agent systems, security automation, tooling</small></a>
+                    <a href="projects.html#agentic">Agentic AI &amp; RAG<small>Multi-agent pipelines, knowledge bases</small></a>
+                    <a href="projects.html#security">Security Automation<small>AI agents for cyber defense</small></a>
+                    <a href="projects.html#tooling">Infrastructure &amp; Tooling<small>Local LLMs, model benchmarks, web UIs</small></a>
+                    <a href="projects.html#outreach">Workshops &amp; Outreach<small>Teaching, hackathons, leadership</small></a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="learning.html">Learning <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="learning.html">All Learning<small>Education, certs, coursework, CTFs</small></a>
+                    <a href="learning.html#education">Education<small>UMD Honors College · ACES program</small></a>
+                    <a href="learning.html#certifications">Certifications<small>CEHv13, Google, Anthropic, LangChain</small></a>
+                    <a href="learning.html#coursework">Coursework<small>Systems, reverse engineering, security</small></a>
+                    <a href="learning.html#competitions">Competitions &amp; CTFs<small>NCL top 6% nationally, PicoCTF</small></a>
+                </div>
+            </li>
+            <li><a href="friends.html">Friends</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="btn btn-cta btn-nav" href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-inner">
+        <div class="hero-copy">
+        <div class="breadcrumb"><a href="index.html">Home</a> / AI</div>
+        <div class="eyebrow">AI Practice</div>
+        <h1 data-stream>Agent architectures that <span class="hl">do real work</span>.</h1>
+        <p class="lead">I design and build multi-agent systems — supervisors coordinating specialized sub-agents, hybrid retrieval keeping answers grounded, and self-correcting loops measurably cutting hallucination. This is my day-to-day practice as an AI/ML major.</p>
+        </div><!-- /hero-copy -->
+        <img class="hero-side tilt-l" src="Images-Bmfy/decor/llm-agent.png" alt="LLM agent illustration with tool loops">
+    </div>
+    <img class="hero-banner" src="Images-Bmfy/hero-agents.svg" alt="Multi-agent RAG architecture: supervisor coordinating discovery, retrieval and wiki-grounding sub-agents">
+</section>
+
+<section class="section" id="agentic">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Multi-agent systems</span>
+            <h2>Orchestration is the hard part. I've made it my specialty.</h2>
+        </div>
+        <div class="feature-row">
+            <div class="feature-copy reveal">
+                <span class="kicker">Agent engineering</span>
+                <h2>Supervisors, sub-agents, tools.</h2>
+                <p>Task decomposition, sub-agent management, context and loop management, tool calling and MCP bridge integration — the plumbing that turns a chat model into a working system.</p>
+                <ul class="checklist">
+                    <li>Multi-agent orchestration pipelines (supervisor + specialist workers)</li>
+                    <li>Self-correcting agent loops with low hallucination rates</li>
+                    <li>MCP tool integration across agent runtimes</li>
+                    <li>Graph workflows, context and loop management</li>
+                </ul>
+                <div class="tags" style="margin-top:16px"><span>LangGraph</span><span>LangChain</span><span>Google ADK</span><span>OpenAI SDK</span><span>Anthropic SDK</span><span>MCP</span></div>
+            </div>
+            <div class="card">
+                <div class="icon"><img src="Images-Bmfy/Icon-3D.png" alt="" style="width:46px;height:46px;object-fit:contain"></div>
+                <h3>How I work</h3>
+                <ul>
+                    <li><b>Decompose</b> — split the task into specialist sub-agents</li>
+                    <li><b>Ground</b> — retrieval with hybrid search + reranking</li>
+                    <li><b>Verify</b> — self-correcting loops and citation checks</li>
+                    <li><b>Guardrail</b> — human-in-the-loop for consequential actions</li>
+                </ul>
+                <a class="card-link" href="projects.html#agentic">See it in the projects →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="rag">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Agentic RAG &amp; LLM wiki</span>
+            <h2>Knowledge that answers with citations.</h2>
+            <p>My current core build: an LLM-wiki knowledge base with hybrid search and ranking, compiled and maintained by a fleet of specialized agents.</p>
+        </div>
+        <div class="grid reveal">
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="15" y2="7"/></svg></div>
+                <h3>Hybrid retrieval</h3>
+                <p>Vector embeddings fused with keyword search, then reranked — precision the models can actually be trusted with.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+                <h3>Specialized sub-agents</h3>
+                <p>Discovery, ingestion, embedding, retrieval, reranking, wiki-grounding and reporting — each agent does one job well.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3.5v5c0 5-3.4 8.3-8 9.5-4.6-1.2-8-4.5-8-9.5v-5L12 3z"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+                <h3>Wiki grounding</h3>
+                <p>Answers compile back into maintained wiki pages — knowledge compounds instead of evaporating between queries.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="modelops">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Model operations</span>
+            <h2>Private models on real hardware, honestly benchmarked.</h2>
+        </div>
+        <div class="feature-row reverse">
+            <div class="feature-media"><img src="Images-Bmfy/model-lab.svg" alt="Local model pipeline: dense and MoE models, inference engines, memory architecture and benchmarks"></div>
+            <div class="feature-copy reveal">
+                <span class="kicker">Local LLMs</span>
+                <h2>Dense &amp; MoE deployment.</h2>
+                <p>I run open-weight models on my own machines — Ollama, llama.cpp and strata across unified-RAM and RTX vRAM + PCIe RAM architectures — and benchmark intelligence versus tokens-per-second across quantization variants.</p>
+                <ul class="checklist">
+                    <li>Quantization trade-off analysis, not vibes</li>
+                    <li>Inference-engine comparison on consumer GPUs</li>
+                    <li>Private AI: sensitive work stays on my network</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-tight" id="stack">
+    <div class="container">
+        <div class="section-head center">
+            <span class="kicker">Frameworks &amp; stack</span>
+            <h2>Certified on the tools I build with.</h2>
+            <p>Every framework below is backed by completed training or certification — ahead-of-curve learning, applied immediately in projects.</p>
+        </div>
+        <div class="logo-grid reveal">
+            <div class="logo-chip"><img class="mark" src="Images-logos/langgraph.svg" alt="" loading="lazy"><b>LangGraph</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/langchain.svg" alt="" loading="lazy"><b>LangChain</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/google.svg" alt="" loading="lazy"><b>Google ADK</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/googlegemini.svg" alt="" loading="lazy"><b>Gemini</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/modelcontextprotocol.svg" alt="" loading="lazy"><b>MCP</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/claude.svg" alt="" loading="lazy"><b>Anthropic</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/openai.svg" alt="" loading="lazy"><b>OpenAI</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/python.svg" alt="" loading="lazy"><b>Python</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/huggingface.svg" alt="" loading="lazy"><b>Hugging Face</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/ollama.svg" alt="" loading="lazy"><b>Ollama</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/vllm.svg" alt="" loading="lazy"><b>vLLM</b></div>
+            <div class="logo-chip"><img class="mark" src="Images-logos/docker.svg" alt="" loading="lazy"><b>Docker</b></div>
+        </div>
+        <p class="fineprint">Product names and logos are trademarks of their respective owners, shown to identify the technologies I design and build with.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="cta-band reveal">
+            <div>
+                <h2>Building agents in production? I want in.</h2>
+                <p>Seeking an AI / Cybersecurity internship where agentic applications are built to be secure and intelligent.</p>
+            </div>
+            <a class="btn btn-cta" href="contact.html">Apply / Contact Me</a>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h4>Bmfy Bo</h4>
+                <p>Computer Science student — AI/ML major, Cybersecurity minor. Building secure, autonomous multi-agent systems that do real work instead of just demoing it.</p>
+            </div>
+            <div>
+                <h4>Site</h4>
+                <ul>
+                    <li><a href="ai.html">AI Practice</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="learning.html">Learning</a></li>
+                    <li><a href="security.html">Cybersecurity</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="friends.html">Friends</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Elsewhere</h4>
+                <ul>
+                    <li><a href="https://github.com/Bm-Fy-Mz" target="_blank" rel="noopener">GitHub — Bm-Fy-Mz</a></li>
+                    <li><a href="https://www.linkedin.com/in/alex-an-a509b53ba/" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="contact.html">Request Resume</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="contact.html">Email me</a></li>
+                    <li>College Park, MD</li>
+                    <li><a href="contact.html">Say hello</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span data-year>2026</span> Bmfy Bo. All rights reserved.</span>
+            <span>Agentic AI · Cybersecurity · UMD Honors</span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

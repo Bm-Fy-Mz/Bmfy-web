@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Bmfy Bo | Agentic AI, Security Automation, LLM Tooling</title>
+    <meta name="description" content="Portfolio of Bmfy Bo: multi-agent RAG knowledge systems, Phish Hunter email-triage agent, daily cybersecurity challenge automation, local LLM deployment and benchmarks, OpenCode web interface, SECURE IT workshop leadership.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav">
+        <a class="brand" href="index.html">
+            <span class="brand-badge">BB</span>
+            <span class="brand-tag">CS · AI/ML &amp; Cybersecurity<br>UMD Honors College</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="ai.html">AI <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="ai.html">AI Practice<small>Agentic AI, RAG and model operations</small></a>
+                    <a href="ai.html#agentic">Multi-Agent Systems<small>LangGraph · LangChain · ADK · MCP</small></a>
+                    <a href="ai.html#rag">Agentic RAG &amp; LLM Wiki<small>Hybrid retrieval, grounded answers</small></a>
+                    <a href="ai.html#modelops">Model Operations<small>Local deployment &amp; benchmarking</small></a>
+                    <a href="ai.html#stack">Frameworks &amp; Stack<small>What I build with, and how I learned it</small></a>
+                </div>
+            </li>
+            <li><a href="security.html">Cybersecurity</a></li>
+            <li class="dropdown active">
+                <a href="projects.html">Projects <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="projects.html">All Projects<small>Agent systems, security automation, tooling</small></a>
+                    <a href="projects.html#agentic">Agentic AI &amp; RAG<small>Multi-agent pipelines, knowledge bases</small></a>
+                    <a href="projects.html#security">Security Automation<small>AI agents for cyber defense</small></a>
+                    <a href="projects.html#tooling">Infrastructure &amp; Tooling<small>Local LLMs, model benchmarks, web UIs</small></a>
+                    <a href="projects.html#outreach">Workshops &amp; Outreach<small>Teaching, hackathons, leadership</small></a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="learning.html">Learning <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="learning.html">All Learning<small>Education, certs, coursework, CTFs</small></a>
+                    <a href="learning.html#education">Education<small>UMD Honors College · ACES program</small></a>
+                    <a href="learning.html#certifications">Certifications<small>CEHv13, Google, Anthropic, LangChain</small></a>
+                    <a href="learning.html#coursework">Coursework<small>Systems, reverse engineering, security</small></a>
+                    <a href="learning.html#competitions">Competitions &amp; CTFs<small>NCL top 6% nationally, PicoCTF</small></a>
+                </div>
+            </li>
+            <li><a href="friends.html">Friends</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="btn btn-cta btn-nav" href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero page-hero">
+    <div class="container hero-inner">
+        <div class="hero-copy">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Projects</div>
+        <div class="eyebrow">Portfolio</div>
+        <h1 data-stream>Systems that <span class="hl">do real work</span> — not just demo.</h1>
+        <p class="lead">Multi-agent pipelines, agentic RAG, AI-driven security automation and local model operations. Public work lives on GitHub; additional projects are under active development.</p>
+        <div class="hero-actions">
+            <a class="btn btn-cta" href="https://github.com/Bm-Fy-Mz" target="_blank" rel="noopener">See on GitHub</a>
+            <a class="btn btn-ghost" href="contact.html">Request Resume</a>
+        </div>
+        </div><!-- /hero-copy -->
+        <img class="hero-side" src="Images-Bmfy/decor/agent2.png" alt="Multi-agent pipeline illustration">
+    </div>
+</section>
+
+<section class="section" id="agentic">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Agentic AI &amp; RAG</span>
+            <h2>Multi-agent systems with retrieval grounding.</h2>
+            <p>Orchestrating supervisors, tools and retrieval into pipelines — with self-correcting loops that measurably cut hallucination.</p>
+        </div>
+        <div class="feature-media" style="margin-bottom:30px"><img src="Images-Bmfy/hero-agents.svg" alt="Multi-agent RAG architecture diagram"></div>
+        <div class="grid reveal">
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="15" y2="7"/></svg></div>
+                <h3>RAG LLM Wiki Knowledge Base Agents</h3>
+                <p>A multi-agent RAG knowledge system built on a hybrid retrieval architecture: specialized sub-agents for discovery, ingestion, embedding, hybrid retrieval, reranking, wiki-grounding and reporting — automating document synthesis and knowledge generation end to end.</p>
+                <div class="tags"><span>LangGraph</span><span>LangChain</span><span>Google ADK</span><span>Hybrid Search</span><span>Vector Embeddings</span></div>
+            </div>
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+                <h3>Autonomous Multi-Agent Pipelines</h3>
+                <p>Self-correcting, RAG-enabled agents with low hallucination rates for automated research and reporting. Multi-agent orchestration pipelines handle task decomposition and sub-agent management through tool calling and MCP bridge integration.</p>
+                <div class="tags"><span>LangGraph</span><span>LangChain</span><span>OpenAI SDK</span><span>MCP</span><span>Self-correcting loops</span></div>
+            </div>
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></div>
+                <h3>Agentic Workflow Automation</h3>
+                <p>Agentic workflows built with OpenCode and OpenClaw, integrating tools and skills to automate multi-step workflows — deep research, report generation and study support used in my own coursework and research.</p>
+                <div class="tags"><span>OpenCode</span><span>OpenClaw</span><span>Skills &amp; Tools</span><span>Deep Research</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="security">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Security Automation</span>
+            <h2>AI agents on the cyber-defence side.</h2>
+            <p>Automating the grunt work of security operations — with human sign-off kept in the loop.</p>
+        </div>
+        <div class="feature-media" style="margin-bottom:30px"><img src="Images-Bmfy/phish-flow.svg" alt="Phish Hunter pipeline: intake, evidence collection, analysis, case record, human approval"></div>
+        <div class="grid reveal">
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><line x1="8.5" y1="11.5" x2="8.51" y2="11.5"/><line x1="12" y1="11.5" x2="12.01" y2="11.5"/><line x1="15.5" y1="11.5" x2="15.51" y2="11.5"/></svg></div>
+                <h3>Phish Hunter — Email Triage Agent</h3>
+                <p>Built in the Google GEAR program: an AI agent that automates suspicious-email investigations, coordinating intake, evidence collection, analysis, explanation, response drafting and case recording. Automated analysis is paired with a human-in-the-loop approval checkpoint before any reply is sent or blocking action applied.</p>
+                <div class="tags"><span>Google GEAR</span><span>Human-in-the-loop</span><span>Threat Analysis</span><span>Case Recording</span></div>
+            </div>
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+                <h3>Daily Cybersecurity Challenge</h3>
+                <p>An agent application and skill that automates daily generation and email delivery of multiple-choice cybersecurity interview questions — complete with explanations — to subscribers, rotating across 22 security domains and five difficulty tiers.</p>
+                <div class="tags"><span>Automation</span><span>Question Bank</span><span>22 Domains</span><span>5 Tiers</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="tooling">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Infrastructure &amp; Tooling</span>
+            <h2>Running models and tooling on my own metal.</h2>
+            <p>Local deployment, honest benchmarks and interfaces that make agent tools practical day to day.</p>
+        </div>
+        <div class="feature-media" style="margin-bottom:30px"><img src="Images-Bmfy/model-lab.svg" alt="Local model deployment and benchmark pipeline diagram"></div>
+        <div class="grid reveal">
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><line x1="9" y1="2" x2="9" y2="6"/><line x1="15" y1="2" x2="15" y2="6"/><line x1="9" y1="18" x2="9" y2="22"/><line x1="15" y1="18" x2="15" y2="22"/><line x1="2" y1="9" x2="6" y2="9"/><line x1="2" y1="15" x2="6" y2="15"/><line x1="18" y1="9" x2="22" y2="9"/><line x1="18" y1="15" x2="22" y2="15"/></svg></div>
+                <h3>Local Model Deployment &amp; Benchmark</h3>
+                <p>Dense and MoE models deployed across inference engines — Ollama, llama.cpp, strata — on unified-RAM and RTX vRAM + PCIe RAM architectures, benchmarked for intelligence and TPS performance across multiple quantization variants.</p>
+                <div class="tags"><span>Ollama</span><span>llama.cpp</span><span>MoE</span><span>Quantization</span><span>Benchmarking</span></div>
+            </div>
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="2" y1="9" x2="22" y2="9"/><circle cx="6" cy="6.5" r="0.6" fill="currentColor"/><circle cx="9" cy="6.5" r="0.6" fill="currentColor"/><polyline points="7 13 9.5 15 7 17"/><line x1="12" y1="17" x2="16" y2="17"/></svg></div>
+                <h3>Web Interface for OpenCode</h3>
+                <p>A portable web interface to manage and interact with the OpenCode CLI, driven through the OpenCode MCP — bringing browser-based control to a terminal-native agent tool.</p>
+                <div class="tags"><span>OpenCode</span><span>MCP</span><span>Web UI</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="outreach">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Workshops &amp; Outreach</span>
+            <h2>Teaching the next cohort in.</h2>
+        </div>
+        <div class="grid reveal grid-2">
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                <h3>SECURE IT 2026 — Team Lead Instructor</h3>
+                <p>Selected as one of five team leaders for a cybersecurity summer camp and workshop at UMD's ACES program. Authored and prepared the teaching curriculum, hands-on practice labs and quizzes that introduce young students to cybersecurity fundamentals and practical skills.</p>
+                <div class="tags"><span>UMD ACES</span><span>Curriculum</span><span>Hands-on Labs</span><span>Leadership</span></div>
+            </div>
+            <div class="card">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                <h3>Technica 2026 — Hackathon</h3>
+                <p>Competed in a 48-hour hackathon in a team of 7 students, cooperating to build and present a comprehensive tech project to judges under time pressure.</p>
+                <div class="tags"><span>48-hour hackathon</span><span>Team of 7</span><span>Rapid Prototyping</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="cta-band reveal">
+            <div>
+                <h2>Want the code or the details?</h2>
+                <p>Most projects have write-ups and repos — and more are under active development.</p>
+            </div>
+            <a class="btn btn-cta" href="contact.html">Ask Me About Them</a>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h4>Bmfy Bo</h4>
+                <p>Computer Science student — AI/ML major, Cybersecurity minor. Building secure, autonomous multi-agent systems that do real work instead of just demoing it.</p>
+            </div>
+            <div>
+                <h4>Site</h4>
+                <ul>
+                    <li><a href="ai.html">AI Practice</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="learning.html">Learning</a></li>
+                    <li><a href="security.html">Cybersecurity</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="friends.html">Friends</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Elsewhere</h4>
+                <ul>
+                    <li><a href="https://github.com/Bm-Fy-Mz" target="_blank" rel="noopener">GitHub — Bm-Fy-Mz</a></li>
+                    <li><a href="https://www.linkedin.com/in/alex-an-a509b53ba/" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="contact.html">Request Resume</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="contact.html">Email me</a></li>
+                    <li>College Park, MD</li>
+                    <li><a href="contact.html">Say hello</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span data-year>2026</span> Bmfy Bo. All rights reserved.</span>
+            <span>Agentic AI · Cybersecurity · UMD Honors</span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
