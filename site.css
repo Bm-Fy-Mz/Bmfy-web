@@ -337,10 +337,10 @@ img { max-width: 100%; height: auto; display: block; }
 .breadcrumb a:hover { text-decoration: underline; }
 
 /* ---------- Sections ---------- */
-.section { padding: 64px 0; }
-.section-tight { padding: 44px 0; }
+.section { padding: 16px 0 38px; }
+.section-tight { padding: 12px 0 26px; }
 
-.section-head { max-width: 700px; margin-bottom: 36px; }
+.section-head { max-width: 700px; margin-bottom: 26px; }
 
 .section-head .kicker {
   display: inline-block;
@@ -1066,11 +1066,11 @@ h2 { font-size: clamp(1.05rem, 2vw, 1.35rem); }
    and tables is explicitly kept dark.
    ============================================================ */
 body.page-light {
-  --bg:     #3d6ea5;   /* dark blue page background */
+  --bg:     #1874CD;   /* blue page background (all pages) */
   --card:   #ffffff;
-  --ink:    #eef6fc;   /* body text sits on the blue bg → light */
+  --ink:    #eef6fc;   /* blue bg → light body text */
   --muted:  #c3d8e8;
-  --line:   #2a5480;
+  --line:   #125BA3;
   --shadow-sm: 0 1px 3px rgba(8, 25, 42, .25);
   --shadow-md: 0 6px 22px rgba(8, 25, 42, .30);
   --shadow-lg: 0 14px 40px rgba(8, 25, 42, .35);
@@ -1127,3 +1127,25 @@ body.page-light .contact-card textarea:focus {
   border-color: #2b7cb8;
   box-shadow: 0 0 0 3px rgba(43, 124, 184, .18);
 }
+
+/* tech-logo icons: SVGs are now painted brown (#8B4517) at the source.
+   The old hover rule darkened icons — on the blue bg, lighten instead. */
+body.page-light .logo-chip:hover img.mark {
+  filter: brightness(1.35) saturate(1.2);
+}
+
+/* index.html only: (section spacing now handled globally — see .section rules) */
+
+/* tighten the gap above "Security skillset" (#skills, Cybersecurity page):
+   trim both the preceding section's bottom padding and #skills' own top */
+section.section + section#skills { padding-top: 0; }
+section.section:has(+ section#skills) { padding-bottom: 14px; }
+/* the real culprit: .feature-row carries a 56px bottom margin — zero it
+   where it sits right above #skills */
+section.section:has(+ section#skills) .feature-row { margin-bottom: 0; }
+
+/* same tightening above "Certifications & training" (#certifications,
+   Learning page): feature-row margin + section paddings */
+section.section + section#certifications { padding-top: 0; }
+section.section:has(+ section#certifications) { padding-bottom: 14px; }
+section.section:has(+ section#certifications) .feature-row { margin-bottom: 0; }
